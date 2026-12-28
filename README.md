@@ -93,7 +93,7 @@ HoneyCloudfinal/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/Chetanareddy18/HoneyCloud.git
+git clone https://github.com/NandiniObulagari/HoneyCloud.git
 cd HoneyCloud
 ```
 

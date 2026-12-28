@@ -1,0 +1,152 @@
+# ============================================
+#   HoneyCloud — .gitignore (Cleaned)
+# ============================================
+
+# ──────────────────────────────────────────
+# Environment & Secrets
+# ──────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ──────────────────────────────────────────
+# Node.js
+# ──────────────────────────────────────────
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# Lock files (optional – remove if you want reproducible builds)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ──────────────────────────────────────────
+# Build outputs / Dist
+# ──────────────────────────────────────────
+dist/
+build/
+out/
+.next/
+.nuxt/
+.vite/
+*.tsbuildinfo
+
+# ──────────────────────────────────────────
+# Logs
+# ──────────────────────────────────────────
+logs/
+log/
+*.log
+*.log.*
+cowrie.log*
+honeynet.log
+access.log
+error.log
+combined.log
+debug.log
+
+# ──────────────────────────────────────────
+# Python
+# ──────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*$py.class
+.Python
+venv/
+env/
+ENV/
+.venv/
+hvenv/
+*.egg-info/
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+.coverage
+htmlcov/
+.tox/
+.nox/
+.ipynb_checkpoints/
+
+# ──────────────────────────────────────────
+# Cache
+# ──────────────────────────────────────────
+.cache/
+.parcel-cache/
+.turbo/
+
+# ──────────────────────────────────────────
+# Data / Sensitive Honeypot Logs & Captures
+# ──────────────────────────────────────────
+HoneyCloud/honeycloud-backend/data/*.json
+HoneyCloud/honeycloud-backend/data/*.csv
+HoneyCloud/honeycloud-backend/data/*.log
+HoneyCloud/ai/*.csv
+HoneyCloud/ai/output.csv
+
+# Keep example/schema
+!HoneyCloud/honeycloud-backend/data/example.json
+
+# ──────────────────────────────────────────
+# OS Files
+# ──────────────────────────────────────────
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ──────────────────────────────────────────
+# IDEs & Editors
+# ──────────────────────────────────────────
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ──────────────────────────────────────────
+# Testing / Coverage
+# ──────────────────────────────────────────
+coverage/
+.nyc_output/
+
+# ──────────────────────────────────────────
+# Misc
+# ──────────────────────────────────────────
+*.pid
+*.seed
+*.pid.lock
+.eslintcache
+.stylelintcache
+.node_modules/
+.honeycloud-backend/data/*.json
+.honeycloud-backend/data/*.csv
+.honeycloud-backend/data/*.log
+.ai/*.csv
+.ai/output.csv
+.honeycloud-frontend/node_modules/
+.honeycloud-frontend/build/
+.honeycloud-frontend/dist/

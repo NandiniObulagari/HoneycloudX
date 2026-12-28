@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@300;400;600;800&family=Orbitron:wght@400;700;900&display=swap');
+
+:root {
+  /* Neon cyber colors */
+  --cyber-bg: #050505;
+  --cyber-surface: rgba(15, 15, 18, 0.7);
+  --neon-cyan: #00f0ff;
+  --neon-green: #39ff14;
+  --neon-red: #ff003c;
+  --neon-orange: #ffaa00;
+  --neon-purple: #b026ff;
+  
+  --glass-border: rgba(255, 255, 255, 0.05);
+  --glass-highlight: rgba(255, 255, 255, 0.1);
+  --cyber-grid: rgba(0, 240, 255, 0.03);
+}
+
+* { 
+  box-sizing: border-box; 
+  margin: 0; 
+  padding: 0; 
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--cyber-bg);
+  background-image: 
+    linear-gradient(var(--cyber-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--cyber-grid) 1px, transparent 1px);
+  background-size: 30px 30px;
+  color: #e2e8f0;
+  overflow: hidden; /* Prevent full body scroll, let individual panes scroll */
+  height: 100vh;
+  width: 100vw;
+}
+
+h1, h2, h3, .cyber-title {
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Terminal Text effect */
+.terminal-text {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.85rem;
+}
+
+/* Glassmorphism Panel */
+.glass-panel {
+  background: var(--cyber-surface);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Awesome glowing scanner lines */
+.glass-panel::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--glass-highlight), transparent);
+  animation: scan 4s linear infinite;
+}
+
+@keyframes scan {
+  0% { transform: translateY(-100%); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(600px); opacity: 0; }
+}
+
+/* Scrollbars */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(0, 240, 255, 0.3); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--neon-cyan); }
+
+/* Glow utilities */
+.glow-text-cyan { text-shadow: 0 0 10px var(--neon-cyan), 0 0 20px var(--neon-cyan); color: #fff;}
+.glow-text-red { text-shadow: 0 0 10px var(--neon-red), 0 0 20px var(--neon-red); color: #fff;}
+.glow-border-red {
+  box-shadow: 0 0 15px rgba(255, 0, 60, 0.5), inset 0 0 15px rgba(255, 0, 60, 0.2);
+  border-color: var(--neon-red) !important;
+}
+
+/* Map fix for GodMode */
+.leaflet-container { 
+  background: #000 !important; 
+  height: 100%;
+  width: 100%;
+  border-radius: inherit;
+}
+.leaflet-control-zoom { display: none; }
+.leaflet-control-attribution { display: none; }

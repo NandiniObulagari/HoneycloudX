@@ -1,0 +1,121 @@
+ip,country,attack,score,response,timestamp,anomaly
+45.33.32.156,Germany,Port Scanning,50,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Reconnaissance,0,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+103.21.244.0,India,Reconnaissance,29,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+103.21.244.0,India,Account Takeover,99,Deploy High-Interaction Honeypot 🚨,2026-03-30 23:05:30.418360,-1
+45.33.32.156,Germany,Reconnaissance,-4,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Reconnaissance,-8,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+103.21.244.0,India,Reconnaissance,22,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+8.8.8.8,USA,Interactive Intrusion,35,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Reconnaissance,9,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Reconnaissance,25,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Port Scanning,34,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+103.21.244.0,India,Reconnaissance,8,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+103.21.244.0,India,Reconnaissance,30,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Account Takeover,88,Deploy High-Interaction Honeypot 🚨,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Reconnaissance,37,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+103.21.244.0,India,Reconnaissance,22,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+103.21.244.0,India,Reconnaissance,32,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+8.8.8.8,USA,Interactive Intrusion,39,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Reconnaissance,-9,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+103.21.244.0,India,Interactive Intrusion,38,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Reconnaissance,3,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Interactive Intrusion,32,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+8.8.8.8,USA,Reconnaissance,-8,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Interactive Intrusion,48,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Reconnaissance,-10,Low Risk 🟢,2026-03-30 23:05:30.418360,-1
+192.168.1.10,USA,Interactive Intrusion,34,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Reconnaissance,-3,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Interactive Intrusion,32,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+8.8.8.8,USA,Reconnaissance,10,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Interactive Intrusion,41,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Reconnaissance,-5,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+8.8.8.8,USA,Interactive Intrusion,41,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Reconnaissance,8,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Interactive Intrusion,49,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+8.8.8.8,USA,Reconnaissance,5,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Interactive Intrusion,32,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Reconnaissance,8,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+103.21.244.0,India,Interactive Intrusion,44,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Reconnaissance,-7,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Interactive Intrusion,40,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Reconnaissance,10,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Interactive Intrusion,44,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+8.8.8.8,USA,Reconnaissance,-4,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Interactive Intrusion,46,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+103.21.244.0,India,Reconnaissance,9,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Interactive Intrusion,35,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Interactive Intrusion,36,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+103.21.244.0,India,Interactive Intrusion,45,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+8.8.8.8,USA,Interactive Intrusion,44,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Reconnaissance,48,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+103.21.244.0,India,Reconnaissance,32,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Reconnaissance,40,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Reconnaissance,30,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Data Exfiltration,74,Monitor Closely 🔍,2026-03-30 23:05:30.418360,-1
+8.8.8.8,USA,Reconnaissance,33,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Reconnaissance,24,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Port Scanning,36,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Reconnaissance,18,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Reconnaissance,33,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Account Takeover,92,Deploy High-Interaction Honeypot 🚨,2026-03-30 23:05:30.418360,-1
+172.217.160.142,Canada,Reconnaissance,1,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+103.21.244.0,India,Reconnaissance,20,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Reconnaissance,10,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Data Exfiltration,76,Monitor Closely 🔍,2026-03-30 23:05:30.418360,-1
+45.33.32.156,Germany,Reconnaissance,23,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Port Scanning,15,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Reconnaissance,-8,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Reconnaissance,34,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Account Takeover,100,Deploy High-Interaction Honeypot 🚨,2026-03-30 23:05:30.418360,-1
+8.8.8.8,USA,Reconnaissance,25,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Reconnaissance,-4,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Reconnaissance,24,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Data Exfiltration,82,Deploy High-Interaction Honeypot 🚨,2026-03-30 23:05:30.418360,-1
+103.21.244.0,India,Reconnaissance,15,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Reconnaissance,31,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Port Scanning,10,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Reconnaissance,31,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+8.8.8.8,USA,Reconnaissance,8,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+103.21.244.0,India,Account Takeover,61,Monitor Closely 🔍,2026-03-30 23:05:30.418360,-1
+8.8.8.8,USA,Reconnaissance,2,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+8.8.8.8,USA,Reconnaissance,16,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Reconnaissance,29,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Data Exfiltration,88,Deploy High-Interaction Honeypot 🚨,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Reconnaissance,38,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Port Scanning,29,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Reconnaissance,40,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Reconnaissance,9,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+192.168.1.10,USA,Reconnaissance,26,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Port Scanning,32,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Port Scanning,23,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Port Scanning,27,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+103.21.244.0,India,Port Scanning,7,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Reconnaissance,-2,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Reconnaissance,34,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Reconnaissance,5,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+45.33.32.156,Germany,Reconnaissance,-1,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+172.217.160.142,Canada,Reconnaissance,32,Low Risk 🟢,2026-03-30 23:05:30.418360,1
+103.21.244.0,India,Reconnaissance,25,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+103.21.244.0,India,Reconnaissance,16,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+192.168.1.10,USA,Reconnaissance,10,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+103.21.244.0,India,Brute Force,24,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+192.168.1.10,USA,Account Takeover,100,Deploy High-Interaction Honeypot 🚨,2026-03-30 23:05:30.419341,-1
+172.217.160.142,Canada,Account Takeover,99,Deploy High-Interaction Honeypot 🚨,2026-03-30 23:05:30.419341,-1
+192.168.1.10,USA,Brute Force,32,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+172.217.160.142,Canada,Reconnaissance,22,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+45.33.32.156,Germany,Reconnaissance,45,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+8.8.8.8,USA,Reconnaissance,3,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+103.21.244.0,India,Reconnaissance,29,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+8.8.8.8,USA,Port Scanning,-5,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+103.21.244.0,India,Reconnaissance,29,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+192.168.1.10,USA,Reconnaissance,-7,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+45.33.32.156,Germany,Account Takeover,93,Deploy High-Interaction Honeypot 🚨,2026-03-30 23:05:30.419341,-1
+172.217.160.142,Canada,Reconnaissance,21,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+192.168.1.10,USA,Reconnaissance,32,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+45.33.32.156,Germany,Reconnaissance,39,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+192.168.1.10,USA,Interactive Intrusion,33,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+172.217.160.142,Canada,Interactive Intrusion,42,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+45.33.32.156,Germany,Interactive Intrusion,40,Low Risk 🟢,2026-03-30 23:05:30.419341,1
+103.21.244.0,India,Data Exfiltration,84,Deploy High-Interaction Honeypot 🚨,2026-03-30 23:05:30.419341,-1
+45.33.32.156,Germany,Reconnaissance,36,Low Risk 🟢,2026-03-30 23:05:30.419341,1
